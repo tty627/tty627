@@ -2,7 +2,7 @@
 
 CS sophomore @ ShanghaiTech University.
 
-📷 Photography · 🥾 Hiking · 🎧 Music
+ Photography ·  Coding ·  Post Punk/J-Pop
 
 [Website](https://tty627.github.io/) · [Projects](https://tty627.github.io/projects/)
 
