@@ -2,9 +2,9 @@
 
 CS sophomore @ ShanghaiTech University.
 
- Photography ·  Coding ·  Post Punk/J-Pop
+Photography · Vibe Coding · Die-hard ACG fan
 
-[Website](https://tty627.github.io/) · [Projects](https://tty627.github.io/projects/)
+More about me -> [Website](https://tty627.github.io/) · [Projects](https://tty627.github.io/projects/)
 
 ---
 
